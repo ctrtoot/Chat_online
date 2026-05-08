@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>App Chat Realtime</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- LOGIN / REGISTER -->
+    <div class="auth-container">
+
+        <!-- LOGIN -->
+        <div class="auth-box" id="loginBox">
+
+            <h2>Login</h2>
+
+            <input
+                type="text"
+                id="loginUsername"
+                placeholder="Username"
+            >
+
+            <input
+                type="password"
+                id="loginPassword"
+                placeholder="Password"
+            >
+
+            <button onclick="login()">
+                Login
+            </button>
+
+            <p>
+                Chưa có tài khoản?
+                <span onclick="showRegister()">
+                    Đăng ký
+                </span>
+            </p>
+
+        </div>
+
+        <!-- REGISTER -->
+        <div class="auth-box hidden" id="registerBox">
+
+            <h2>Register</h2>
+
+            <input
+                type="text"
+                id="registerUsername"
+                placeholder="Username"
+            >
+
+            <input
+                type="password"
+                id="registerPassword"
+                placeholder="Password"
+            >
+
+            <button onclick="register()">
+                Register
+            </button>
+
+            <p>
+                Đã có tài khoản?
+                <span onclick="showLogin()">
+                    Đăng nhập
+                </span>
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- CHAT APP -->
+    <div class="container hidden">
+
+        <!-- SIDEBAR -->
+        <div class="sidebar">
+
+            <h2>Online Users</h2>
+
+            <ul id="users"></ul>
+
+        </div>
+
+        <!-- CHAT AREA -->
+        <div class="chat-area">
+
+            <!-- HEADER -->
+            <div class="top">
+
+                <div class="chat-header">
+
+                    <div class="header-top">
+
+                        <h3 id="welcome"></h3>
+
+                        <button
+                            onclick="logout()"
+                            id="logoutBtn"
+                        >
+                            Logout
+                        </button>
+
+                    </div>
+
+                    <p id="chatWith">
+                        Chưa chọn người chat
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- CHAT BOX -->
+            <div id="chatBox"></div>
+
+            <!-- INPUT -->
+            <div class="bottom">
+
+                <input
+                    type="text"
+                    id="message"
+                    placeholder="Nhập tin nhắn"
+                >
+
+                <button onclick="sendMessage()">
+                    Send
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- SOCKET -->
+    <script src="/socket.io/socket.io.js"></script>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+
+</body>
+</html>

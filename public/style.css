@@ -1,0 +1,265 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#f1f5f9;
+}
+
+/* ================= AUTH ================= */
+
+.auth-container{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.auth-box{
+    width:350px;
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.auth-box h2{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.auth-box input{
+    width:100%;
+    padding:12px;
+    margin-bottom:15px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:15px;
+}
+
+.auth-box p{
+    margin-top:15px;
+    text-align:center;
+}
+
+.auth-box span{
+    color:#2563eb;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+.auth-box span:hover{
+    text-decoration:underline;
+}
+
+/* ================= BUTTON ================= */
+
+button{
+
+    padding:12px 20px;
+
+    border:none;
+
+    background:#2563eb;
+
+    color:white;
+
+    cursor:pointer;
+
+    border-radius:8px;
+
+    font-size:15px;
+
+    font-weight:bold;
+
+    transition:0.2s;
+
+    width:100%;
+}
+
+button:hover{
+
+    background:#1d4ed8;
+
+    transform:scale(1.02);
+}
+
+/* ================= CHAT LAYOUT ================= */
+
+.container{
+    display:flex;
+    height:100vh;
+}
+
+.hidden{
+    display:none;
+}
+
+/* ================= SIDEBAR ================= */
+
+.sidebar{
+    width:25%;
+    background:#0f172a;
+    color:white;
+    padding:20px;
+}
+
+.sidebar h2{
+    margin-bottom:20px;
+}
+
+.sidebar ul{
+    list-style:none;
+}
+
+.sidebar li{
+    background:#1e293b;
+    padding:12px;
+    margin-bottom:10px;
+    border-radius:8px;
+    cursor:pointer;
+    transition:0.2s;
+}
+
+.sidebar li:hover{
+    background:#334155;
+}
+
+/* ================= CHAT AREA ================= */
+
+.chat-area{
+    width:75%;
+    display:flex;
+    flex-direction:column;
+    background:#e2e8f0;
+}
+
+/* ================= HEADER ================= */
+
+.top{
+    background:white;
+    padding:15px 20px;
+    border-bottom:1px solid #ddd;
+}
+
+.chat-header{
+    display:flex;
+    flex-direction:column;
+}
+
+.header-top{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+#chatWith{
+    color:gray;
+    margin-top:5px;
+    font-size:14px;
+}
+
+/* ================= LOGOUT ================= */
+
+#logoutBtn{
+
+    width:auto;
+
+    background:red;
+
+    padding:10px 18px;
+}
+
+#logoutBtn:hover{
+
+    background:darkred;
+}
+
+/* ================= CHAT BOX ================= */
+
+#chatBox{
+    flex:1;
+    overflow-y:auto;
+    padding:20px;
+    display:flex;
+    flex-direction:column;
+}
+
+/* ================= MESSAGE ================= */
+
+.message{
+    padding:10px 14px;
+    margin-bottom:12px;
+    border-radius:12px;
+    max-width:300px;
+    word-wrap:break-word;
+}
+
+.message p{
+    margin-top:5px;
+}
+
+.message small{
+
+    display:block;
+
+    margin-top:6px;
+
+    font-size:11px;
+
+    opacity:0.7;
+}
+
+/* ================= MY MESSAGE ================= */
+
+.my-message{
+    background:#2563eb;
+    color:white;
+    margin-left:auto;
+}
+
+/* ================= OTHER MESSAGE ================= */
+
+.other-message{
+    background:white;
+    color:black;
+    margin-right:auto;
+}
+
+/* ================= INPUT AREA ================= */
+
+.bottom{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    padding:15px;
+    background:white;
+    border-top:1px solid #ddd;
+}
+
+.bottom input{
+    flex:1;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    outline:none;
+    font-size:15px;
+}
+
+.bottom button{
+
+    width:auto;
+
+    min-width:100px;
+
+    height:45px;
+}
+
+/* ================= ONLINE ================= */
+
+.online{
+    color:lime;
+}
